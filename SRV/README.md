@@ -99,3 +99,29 @@ from sklearn.pipeline import make_pipeline
 pip install scikit-learn
 python svm.py
 ```
+
+---
+
+### Referências (ABNT)
+
+- BURGES, Christopher J. C. A Tutorial on Support Vector Machines for Pattern Recognition. **Data Mining and Knowledge Discovery**, v. 2, n. 2, p. 121–167, 1998. DOI: https://doi.org/10.1023/A:1009715923555.
+  - *Tutorial clássico com a derivação matemática das SVMs (dimensão VC, dualidade de Lagrange e truque de kernel).*
+
+- CORTES, Corinna; VAPNIK, Vladimir. Support-Vector Networks. **Machine Learning**, v. 20, n. 3, p. 273–297, 1995. DOI: https://doi.org/10.1007/BF00994018.
+  - *Artigo seminal que formalizou as Máquinas de Vetores de Suporte modernas (margem suave e funções de kernel).*
+
+- FACELI, Katti; LORENA, Ana Carolina; GAMA, João; ALMEIDA, Tiago Agostinho de; CARVALHO, André Carlos Ponce de Leon Ferreira de. **Inteligência Artificial**: uma abordagem de aprendizado de máquina. 2. ed. Rio de Janeiro: LTC, 2021.
+  - *Livro nacional de referência sobre Aprendizado de Máquina, cobrindo teoria, avaliação de modelos e algoritmos supervisionados como SVM.*
+
+- HAYKIN, Simon. **Redes Neurais**: princípios e prática. 2. ed. Porto Alegre: Bookman, 2001.
+  - *Aborda as SVMs sob a ótica da Teoria do Aprendizado Estatístico e sua relação com redes neurais.*
+
+- JAMES, Gareth; WITTEN, Daniela; HASTIE, Trevor; TIBSHIRANI, Robert; TAYLOR, Jonathan. **An Introduction to Statistical Learning**: with Applications in Python. Cham: Springer, 2023. Disponível em: https://www.statlearning.com/. Acesso em: 30 nov. 2026.
+  - *Possui capítulo dedicado a Support Vector Machines com explicação intuitiva e laboratórios práticos em Python.*
+
+- LORENA, Ana Carolina; CARVALHO, André C. P. L. F. de. Uma Introdução às Support Vector Machines. **Revista de Informática Teórica e Aplicada (RITA)**, Porto Alegre, v. 14, n. 2, p. 43–67, 2007. DOI: https://doi.org/10.22456/2175-2745.5690.
+  - *Uma das principais referências introdutórias em português sobre Teoria do Aprendizado Estatístico e SVMs.*
+
+- SCIKIT-LEARN DEVELOPERS. **Support Vector Machines — User Guide**. Disponível em: https://scikit-learn.org/stable/modules/svm.html. Acesso em: 30 nov. 2026.
+  - *Documentação oficial do `scikit-learn` utilizada no código (`SVC`, kernels, parâmetros `C` e `gamma` e boas práticas de padronização).*
+
